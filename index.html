@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>反射神経ゲーム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="game-header">
+            <h1>反射神経ゲーム</h1>
+            <div class="header-info">
+                <div class="timer">
+                    <span class="label">タイム:</span>
+                    <span id="timer">0.00</span>秒
+                </div>
+            </div>
+        </header>
+
+        <main class="game-main">
+            <div class="game-area" id="gameArea">
+                <!-- Welcome Screen - Initial State -->
+                <div class="welcome-screen" id="welcomeScreen">
+                    <h2>数字を小さい順にタップしよう！</h2>
+                    <p>スタートボタンを押してゲームを開始してください</p>
+                    <div class="mode-buttons">
+                        <button class="btn btn--primary btn--xl start-button-center" id="startEasyBtn">初級</button>
+                        <button class="btn btn--primary btn--xl start-button-center" id="startMediumBtn">中級</button>
+                        <button class="btn btn--primary btn--xl start-button-center" id="startHardBtn">上級</button>
+                    </div>
+                </div>
+                
+                <!-- Game Completed Screen - Hidden by Default -->
+                <div class="game-completed hidden" id="gameCompleted">
+                    <h2>🎉 クリア！</h2>
+                    <p class="final-time">クリアタイム: <span id="finalTime">0.00</span>秒</p>
+                    <p class="evaluation-text" id="evaluationText"></p>
+                    <button class="btn btn--primary" id="playAgainBtn">もう一度プレイ</button>
+                </div>
+            </div>
+
+            <!-- Control Panel with Progress Info Always Visible -->
+            <div class="control-panel">
+                <div class="control-panel-spacer"></div>
+                <div class="progress-info">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span class="progress-text" id="progressText">0/10</span>
+                </div>
+            </div>
+        </main>
+
+        
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
